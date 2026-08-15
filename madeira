@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planificación Madeira (23 - 28 Agosto)</title>
+    <style>
+        :root {
+            --primary: #0284c7;
+            --primary-dark: #0369a1;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --border: #e2e8f0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 900px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            color: var(--primary-dark);
+            margin-bottom: 5px;
+        }
+
+        p.subtitle {
+            color: #64748b;
+            margin: 0;
+        }
+
+        .accordion-item {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            border: 1px solid var(--border);
+            overflow: hidden;
+        }
+
+        .accordion-header {
+            width: 100%;
+            padding: 18px 24px;
+            background: none;
+            border: none;
+            outline: none;
+            text-align: left;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background-color 0.2s ease;
+        }
+
+        .accordion-header:hover {
+            background-color: #f1f5f9;
+        }
+
+        .icon {
+            transition: transform 0.3s ease;
+            font-size: 1.2rem;
+        }
+
+        .accordion-item.active .icon {
+            transform: rotate(180deg);
+        }
+
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+            border-top: 1px solid transparent;
+        }
+
+        .accordion-item.active .accordion-content {
+            border-top-color: var(--border);
+        }
+
+        .table-container {
+            overflow-x: auto;
+            padding: 15px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.9rem;
+        }
+
+        th, td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+
+        th {
+            background-color: #f8fafc;
+            color: #475569;
+            font-weight: 600;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .badge-bocadillo {
+            background-color: #fef3c7;
+            color: #92400e;
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        .badge-restaurante {
+            background-color: #e0f2fe;
+            color: #0369a1;
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-weight: 600;
+            display: inline-block;
+        }
+
+        .map-container {
+            padding: 0 15px 15px 15px;
+            text-align: center;
+        }
+
+        .map-container img {
+            width: 100%;
+            max-width: 800px;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>✈️ Madeira 2026</h1>
+        <p class="subtitle">Planificación Definitiva del Viaje (23 – 28 de Agosto)</p>
+    </header>
+
+    <!-- DOMINGO 23 -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span>📅 Domingo 23 de Agosto – Llegada y Funchal</span>
+            <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Horario</th>
+                            <th>Actividad / Itinerario</th>
+                            <th>Comida / Bocadillo</th>
+                            <th>Atardecer</th>
+                            <th>Dónde Cenar</th>
+                            <th>Aparcamiento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>13:00 - 14:15</b></td>
+                            <td>Llegada al Aeropuerto Cristiano Ronaldo y traslado a Funchal.</td>
+                            <td rowspan="5"><span class="badge-restaurante">En Restaurante</span><br>Comida relajada cerca del alojamiento en Funchal.</td>
+                            <td rowspan="5"><b>Forte de São Tiago / Praia da Barreirinha:</b> Atardecer urbano frente al mar desde la costa este de Funchal.</td>
+                            <td rowspan="5"><b>Zona Velha de Funchal:</b><br><i>Gavião Novo</i> (pescado) o <i>Barreirinha Bar Café</i>.</td>
+                            <td rowspan="5">Sin coche aún.</td>
+                        </tr>
+                        <tr><td><b>14:15 - 16:00</b></td><td>Check-in en el apartamento y almuerzo.</td></tr>
+                        <tr><td><b>16:00 - 18:30</b></td><td>Paseo por el centro: Catedral, Av. Arriaga, Rua Santa Maria y Portas Abertas.</td></tr>
+                        <tr><td><b>18:30 - 20:00</b></td><td>Caminata a Forte de São Tiago y baño en Praia da Barreirinha / Almirante Reis.</td></tr>
+                        <tr><td><b>20:00+</b></td><td>Cena en la Zona Velha.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="map-container">
+                <img src="https://maps.googleapis.com/maps/api/staticmap?size=800x400&maptype=roadmap&path=color:0xff0000ff|weight:4|Aeroporto+da+Madeira|Funchal,Madeira&markers=color:blue|label:S|Aeroporto+da+Madeira&markers=color:red|label:1|Funchal,Madeira&key=TU_API_KEY" alt="Ruta Día 23">
+            </div>
+        </div>
+    </div>
+
+    <!-- LUNES 24 -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span>📅 Lunes 24 de Agosto – Monte, Acantilados y Costa Sur</span>
+            <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Horario</th>
+                            <th>Actividad / Itinerario</th>
+                            <th>Comida / Bocadillo</th>
+                            <th>Atardecer</th>
+                            <th>Dónde Cenar</th>
+                            <th>Aparcamiento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>08:30 - 09:45</b></td>
+                            <td>Mercado dos Lavradores (fruta) y Fábrica Santo António.</td>
+                            <td rowspan="6"><span class="badge-restaurante">En Restaurante</span><br>Bahía de Câmara de Lobos (<i>Vila do Peixe</i> / <i>Vila da Carne</i>) o playa de Calheta.</td>
+                            <td rowspan="6"><b>Cristo Rei de Garajau:</b> Atardecer espectacular con vistas a los acantilados de Funchal y al océano.</td>
+                            <td rowspan="6"><b>Regreso a Funchal:</b><br>Zona del Lido o Marina (<i>O Império</i>, <i>A Seta</i> o centro histórico).</td>
+                            <td rowspan="6">Parking apartamento (para Monte) / Parking Cabo Girão / Parking Bahía Câmara de Lobos / Parking Cristo Rei.</td>
+                        </tr>
+                        <tr><td><b>10:00 - 10:15</b></td><td>Recogida del coche en AKI RENT A CAR.</td></tr>
+                        <tr><td><b>10:15 - 13:30</b></td><td>Teleférico a Monte y visita a Jardim Monte Palace.</td></tr>
+                        <tr><td><b>13:30 - 18:00</b></td><td>Acantilado de Cabo Girão (pasarela) y visita a Câmara de Lobos.</td></tr>
+                        <tr><td><b>18:00 - 20:30</b></td><td>Puesta de sol en el Mirador de Cristo Rei (Garajau).</td></tr>
+                        <tr><td><b>20:30+</b></td><td>Regreso a Funchal y cena.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="map-container">
+                <img src="https://maps.googleapis.com/maps/api/staticmap?size=800x400&maptype=roadmap&path=color:0xff0000ff|weight:4|Funchal,Madeira|Cabo+Girao,Madeira|Camara+de+Lobos,Madeira|Cristo+Rei+Garajau,Madeira|Funchal,Madeira&markers=color:blue|label:S|Funchal,Madeira&markers=color:red|label:1|Cabo+Girao,Madeira&markers=color:red|label:2|Camara+de+Lobos,Madeira&markers=color:red|label:3|Cristo+Rei+Garajau,Madeira&key=TU_API_KEY" alt="Ruta Día 24">
+            </div>
+        </div>
+    </div>
+
+    <!-- MARTES 25 -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span>📅 Martes 25 de Agosto – Pico do Arieiro, PR9 y Santana</span>
+            <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Horario</th>
+                            <th>Actividad / Itinerario</th>
+                            <th>Comida / Bocadillo</th>
+                            <th>Atardecer</th>
+                            <th>Dónde Cenar</th>
+                            <th>Aparcamiento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>06:15 - 09:30</b></td>
+                            <td>Amanecer en Pico del Arieiro (~07:20 h) y tramo PR1.</td>
+                            <td rowspan="4"><span class="badge-bocadillo">LLEVAR BOCADILLO</span><br><b>Imprescindible</b> para el PR9 Caldeirão Verde (sin servicios en ruta).</td>
+                            <td rowspan="4"><b>Guindaste o Rocha do Navio (Santana):</b> Atardecer dorando los acantilados del norte desde la costa.</td>
+                            <td rowspan="4"><b>Fuera de Funchal (Santana):</b><br><i>Hotel Quinta do Furão</i> (cenar en su terraza sobre acantilados).</td>
+                            <td rowspan="4">Aparcamiento P1/P2 Pico del Arieiro / Parking Parque Florestal das Queimadas / Aparcamientos de Santana y São Jorge.</td>
+                        </tr>
+                        <tr><td><b>09:30 - 14:00</b></td><td>Parque Florestal das Queimadas: Levada do Caldeirão Verde (PR9) hasta la cascada.</td></tr>
+                        <tr><td><b>14:00 - 17:30</b></td><td>Casas Típicas de Santana y Ruins of St. George.</td></tr>
+                        <tr><td><b>17:30+</b></td><td>Paseo por los acantilados del norte, cena en la zona y regreso.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="map-container">
+                <img src="https://maps.googleapis.com/maps/api/staticmap?size=800x400&maptype=roadmap&path=color:0xff0000ff|weight:4|Funchal,Madeira|Pico+do+Arieiro,Madeira|Parque+Florestal+das+Queimadas,Madeira|Casas+Tipicas+de+Santana,Madeira|Ruins+of+St.+George,Madeira|Funchal,Madeira&markers=color:blue|label:S|Funchal,Madeira&markers=color:red|label:1|Pico+do+Arieiro,Madeira&markers=color:red|label:2|Parque+Florestal+das+Queimadas,Madeira&markers=color:red|label:3|Casas+Tipicas+de+Santana,Madeira&markers=color:red|label:4|Ruins+of+St.+George,Madeira&key=TU_API_KEY" alt="Ruta Día 25">
+            </div>
+        </div>
+    </div>
+
+    <!-- MIÉRCOLES 26 (CAMBIADO CON JUEVES) -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span>📅 Miércoles 26 de Agosto – Punta de San Lorenzo y Atardecer Oeste</span>
+            <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Horario</th>
+                            <th>Actividad / Itinerario</th>
+                            <th>Comida / Bocadillo</th>
+                            <th>Atardecer</th>
+                            <th>Dónde Cenar</th>
+                            <th>Aparcamiento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>08:30 - 14:00</b></td>
+                            <td>Senderismo en Punta de San Lorenzo (PR8), Ponta do Rosto, Caniçal y Miradouro da Portela.</td>
+                            <td rowspan="3"><span class="badge-bocadillo">LLEVAR BOCADILLO</span><br><b>Muy Recomendado</b> para el PR8 (sendero volcánico sin sombras).</td>
+                            <td rowspan="3"><b>Ponta do Pargo Lighthouse:</b> El punto más occidental; el sol se oculta directo sobre el horizonte del Atlántico.</td>
+                            <td rowspan="3"><b>Fuera de Funchal (Paul do Mar):</b><br><i>Maktub Pub</i> (ambiente marinero, pescado fresco y cócteles).</td>
+                            <td rowspan="3">Aparcamiento Baía d'Abra (Punta de San Lorenzo) / Parking Miradores / Parking apartamento en Funchal.</td>
+                        </tr>
+                        <tr><td><b>14:00 - 18:00</b></td><td>Regreso a Funchal: tarde libre para compras, paseo o playa urbana.</td></tr>
+                        <tr><td><b>18:00+</b></td><td>Excursión al oeste para ver el atardecer y última cena especial.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="map-container">
+                <img src="https://maps.googleapis.com/maps/api/staticmap?size=800x400&maptype=roadmap&path=color:0xff0000ff|weight:4|Funchal,Madeira|Ponta+de+Sao+Lourenco,Madeira|Ponta+do+Rosto,Madeira|Miradouro+da+Portela,Madeira|Ponta+do+Pargo,Madeira|Funchal,Madeira&markers=color:blue|label:S|Funchal,Madeira&markers=color:red|label:1|Ponta+de+Sao+Lourenco,Madeira&markers=color:red|label:2|Ponta+do+Pargo,Madeira&key=TU_API_KEY" alt="Ruta Día 26">
+            </div>
+        </div>
+    </div>
+
+    <!-- JUEVES 27 (CAMBIADO CON MIÉRCOLES) -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span>📅 Jueves 27 de Agosto – Bosque de Fanal, Porto Moniz y Seixal</span>
+            <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Horario</th>
+                            <th>Actividad / Itinerario</th>
+                            <th>Comida / Bocadillo</th>
+                            <th>Atardecer</th>
+                            <th>Dónde Cenar</th>
+                            <th>Aparcamiento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>06:30 - 08:30</b></td>
+                            <td>Amanecer en Mirador de Guindaste (pasarelas de cristal).</td>
+                            <td rowspan="6"><span class="badge-bocadillo">BOCADILLO OPCIONAL</span><br>Recomendado para picnic en Fanal o playa negra de Seixal.</td>
+                            <td rowspan="6"><b>Paul da Serra o Mirador Ribeira da Janela:</b> Atardecer sobre el mar de nubes en la meseta o sobre los islotes.</td>
+                            <td rowspan="6"><b>Fuera de Funchal (Seixal):</b><br><i>Casa de Pasto Justiniano</i> (Chão da Ribeira) para probar la mejor espetada.</td>
+                            <td rowspan="6">Parking Mirador Guindaste / Parking Fanal / Parking Porto Moniz / Parking Puerto Seixal / Arcén Cascada de los Ángeles.</td>
+                        </tr>
+                        <tr><td><b>08:30 - 11:30</b></td><td>Bosque de Fanal Forestry Station entre tilos centenarios.</td></tr>
+                        <tr><td><b>11:30 - 15:00</b></td><td>Mirador Ilheus da Ribeira da Janela + Piscinas Naturales de Porto Moniz.</td></tr>
+                        <tr><td><b>15:00 - 18:30</b></td><td>Recorrido por Seixal: piscinas, Praia do Porto do Seixal, Espaço Infinito y Véu da Noiva.</td></tr>
+                        <tr><td><b>18:30 - 20:00</b></td><td>Parada en la Cascada de los Ángeles (Ponta do Sol).</td></tr>
+                        <tr><td><b>20:00+</b></td><td>Cena en la costa norte/suroeste y regreso a Funchal.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="map-container">
+                <img src="https://maps.googleapis.com/maps/api/staticmap?size=800x400&maptype=roadmap&path=color:0xff0000ff|weight:4|Funchal,Madeira|Miradouro+do+Guindaste,Madeira|Fanal,Madeira|Porto+Moniz,Madeira|Seixal,Madeira|Ponta+do+Sol,Madeira|Funchal,Madeira&markers=color:blue|label:S|Funchal,Madeira&markers=color:red|label:1|Miradouro+do+Guindaste,Madeira&markers=color:red|label:2|Fanal,Madeira&markers=color:red|label:3|Porto+Moniz,Madeira&markers=color:red|label:4|Seixal,Madeira&key=TU_API_KEY" alt="Ruta Día 27">
+            </div>
+        </div>
+    </div>
+
+    <!-- VIERNES 28 -->
+    <div class="accordion-item">
+        <button class="accordion-header">
+            <span>📅 Viernes 28 de Agosto – Check-out y Regreso</span>
+            <span class="icon">▼</span>
+        </button>
+        <div class="accordion-content">
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Horario</th>
+                            <th>Actividad / Itinerario</th>
+                            <th>Comida / Bocadillo</th>
+                            <th>Atardecer</th>
+                            <th>Dónde Cenar</th>
+                            <th>Aparcamiento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><b>08:30 - 09:45</b></td>
+                            <td>Check-out del apartamento y equipaje listo.</td>
+                            <td rowspan="4"><span class="badge-restaurante">Aeropuerto / Funchal</span><br>Snacking rápido antes del embarque.</td>
+                            <td rowspan="4">N/A (Vuelo por la tarde)</td>
+                            <td rowspan="4">N/A</td>
+                            <td rowspan="4">Parking apartamento / Oficina AKI RENT A CAR / Aeropuerto.</td>
+                        </tr>
+                        <tr><td><b>10:00</b></td><td>Devolución del coche en AKI RENT A CAR.</td></tr>
+                        <tr><td><b>10:15 - 12:30</b></td><td>Traslado al Aeropuerto Cristiano Ronaldo y trámites.</td></tr>
+                        <tr><td><b>15:15</b></td><td>Salida del vuelo de regreso.</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="map-container">
+                <img src="https://maps.googleapis.com/maps/api/staticmap?size=800x400&maptype=roadmap&path=color:0xff0000ff|weight:4|Funchal,Madeira|Aeroporto+da+Madeira&markers=color:blue|label:S|Funchal,Madeira&markers=color:red|label:E|Aeroporto+da+Madeira&key=TU_API_KEY" alt="Ruta Día 28">
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    document.querySelectorAll('.accordion-header').forEach(button => {
+        button.addEventListener('click', () => {
+            const accordionItem = button.parentElement;
+            const content = button.nextElementSibling;
+
+            document.querySelectorAll('.accordion-item').forEach(item => {
+                if (item !== accordionItem) {
+                    item.classList.remove('active');
+                    item.querySelector('.accordion-content').style.maxHeight = null;
+                }
+            });
+
+            accordionItem.classList.toggle('active');
+
+            if (accordionItem.classList.contains('active')) {
+                content.style.maxHeight = content.scrollHeight + "px";
+            } else {
+                content.style.maxHeight = null;
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
